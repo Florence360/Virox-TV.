@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip .github/workflows/Virox_TV_Android_Studio_Project.zip -d source
+          unzip Virox_TV_Android_Studio_Project.zip -d source
           cd source/iFFALCON_AppleTV_Launcher
 
       - name: Set up Java
